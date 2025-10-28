@@ -1,0 +1,55 @@
+[
+  {
+    "id": "ALERT-001",
+    "room_id": "ROOM-A",
+    "room_name": "Cold Room A",
+    "current_temperature": -18.5,
+    "min_threshold": -20,
+    "max_threshold": -16,
+    "status": "NORMAL",
+    "timestamp": "2025-10-29T10:30:00Z"
+  },
+  {
+    "id": "ALERT-002",
+    "room_id": "ROOM-B",
+    "room_name": "Cold Room B",
+    "current_temperature": -14.2,
+    "min_threshold": -20,
+    "max_threshold": -16,
+    "status": "WARNING",
+    "timestamp": "2025-10-29T10:25:00Z",
+    "duration_minutes": 15
+  },
+  {
+    "id": "ALERT-003",
+    "room_id": "ROOM-C",
+    "room_name": "Cold Room C",
+    "current_temperature": -22.8,
+    "min_threshold": -20,
+    "max_threshold": -16,
+    "status": "CRITICAL",
+    "timestamp": "2025-10-29T10:20:00Z",
+    "duration_minutes": 45
+  },
+  {
+    "id": "ALERT-004",
+    "room_id": "ROOM-D",
+    "room_name": "Cold Room D",
+    "current_temperature": -17.1,
+    "min_threshold": -20,
+    "max_threshold": -16,
+    "status": "NORMAL",
+    "timestamp": "2025-10-29T10:35:00Z"
+  },
+  {
+    "id": "ALERT-005",
+    "room_id": "ROOM-E",
+    "room_name": "Cold Room E",
+    "current_temperature": -13.5,
+    "min_threshold": -20,
+    "max_threshold": -16,
+    "status": "CRITICAL",
+    "timestamp": "2025-10-29T10:15:00Z",
+    "duration_minutes": 62
+  }
+]
